@@ -49,3 +49,35 @@
     gap: 16px;
 }
 
+.banner{
+
+display:flex;
+align-items: center;
+}
+
+.bannerimage{
+width: 60%;
+margin: 32px 24px;
+
+}
+
+
+h2{
+color: aqua;
+}
+
+p{
+color: black;
+}
+
+.bannerbutton{
+background-color: black;
+color: white;
+padding: 8px;
+padding: 8px;
+display: flex;
+}
+
+.container{
+    background-color: gray;
+}

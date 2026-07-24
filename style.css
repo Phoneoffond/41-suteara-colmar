@@ -11,5 +11,40 @@
     "wdth" 100;
 }
 
+.header{
+    height: 64px;
+    background-color: white;
+    display: flexbox;
+}
+
+.logo{
+    padding-left: 24px;
+    
 
 
+}
+
+.boldheader{
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    height: 32px;
+
+  
+}
+
+.thinheader{
+    font-size: 24px;
+    font-weight:lighter;
+    text-transform: uppercase;
+    height: 32px;
+   
+   
+}
+
+.nav{
+    justify-content: flex-end;
+    
+   
+    
+}
